@@ -1,0 +1,584 @@
+/* ============================================================
+   KUSHAGRA.OS HERO — Five-Module Identity Core
+   ============================================================ */
+
+/* ---- Root Container ---- */
+.kushagra-hero {
+  position: relative;
+  background: linear-gradient(to bottom, #141417, #0c0c0e);
+  border: 1px solid #2c2c2e;
+  border-radius: 24px;
+  overflow-y: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  color: #fff;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  flex: 1;
+  min-height: 0;
+}
+.kushagra-hero::-webkit-scrollbar {
+  display: none;
+}
+
+/* ---- Blueprint Background ---- */
+.hero-blueprint {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+.hero-blueprint svg {
+  width: 100%;
+  height: 100%;
+  opacity: 0.025;
+}
+
+/* ---- Header Strip ---- */
+.hero-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(34, 34, 34, 0.8);
+  position: relative;
+  z-index: 2;
+}
+.logo-status {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.6rem;
+  color: #666;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+.status-dot {
+  width: 6px;
+  height: 6px;
+  background: #00ff66;
+  border-radius: 50%;
+  box-shadow: 0 0 4px #00ff66;
+  animation: pulse 2s infinite;
+}
+.brand-notch {
+  position: absolute;
+  top: -1.25rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #0d0d0f;
+  padding: 0.4rem 1.25rem;
+  border-bottom-left-radius: 0.75rem;
+  border-bottom-right-radius: 0.75rem;
+  border: 1px solid #2c2c2e;
+  border-top: none;
+  display: none;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.6rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 0.1em;
+  z-index: 10;
+}
+@media (min-width: 1024px) {
+  .brand-notch { display: flex; }
+}
+.brand-notch-led {
+  width: 6px;
+  height: 6px;
+  background: #00ff66;
+  border-radius: 50%;
+  box-shadow: 0 0 5px #00ff66;
+}
+
+/* ---- Shared Module Plate ---- */
+.module-plate {
+  background: #111113;
+  border: 1px solid #222;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.7);
+}
+.module-plate::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.06), transparent);
+}
+.module-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.5rem;
+  color: #555;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+/* ---- Scanline Overlay ---- */
+.scanlines {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(255, 255, 255, 0.008) 0px,
+    rgba(255, 255, 255, 0.008) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* ============================================================
+   MODULE 01 — PROFILE CORE
+   ============================================================ */
+.profile-core {
+  flex: 0 0 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+/* Portrait Housing — triple ring mount */
+.portrait-mount {
+  position: relative;
+  width: 12.5rem;
+  height: 12.5rem;
+}
+
+/* Outer engraved ring */
+.portrait-ring-outer {
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 2px solid #1a1a1c;
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.5);
+}
+/* Engraved tick marks around the ring */
+.portrait-ring-outer::before {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  border: 1px dashed rgba(255, 255, 255, 0.04);
+}
+
+/* Pulsing glow ring */
+.portrait-glow-ring {
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(0, 229, 255, 0.25);
+  animation: glow-pulse 3s ease-in-out infinite;
+}
+@keyframes glow-pulse {
+  0%, 100% { opacity: 0.4; transform: scale(0.98); }
+  50% { opacity: 1; transform: scale(1); }
+}
+
+/* Middle metal ring */
+.portrait-ring-mid {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2a2a2c, #0a0a0c);
+  padding: 3px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.9), inset 0 1px 2px rgba(255, 255, 255, 0.08);
+  border: 1px solid #111;
+}
+
+/* Inner recessed well */
+.portrait-well {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #050505;
+  box-shadow: inset 0 4px 12px rgba(0, 0, 0, 0.95);
+  position: relative;
+}
+.portrait-well img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) brightness(90%) contrast(110%);
+}
+.portrait-well::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.8);
+  pointer-events: none;
+}
+
+/* Engraved label around portrait */
+.portrait-engrave {
+  position: absolute;
+  bottom: -2px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.4rem;
+  color: rgba(255, 255, 255, 0.12);
+  letter-spacing: 0.2em;
+  white-space: nowrap;
+}
+
+/* Status LED below portrait */
+.profile-led {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.55rem;
+  color: #555;
+  font-weight: 700;
+}
+.profile-led-dot {
+  width: 5px;
+  height: 5px;
+  background: #00ff66;
+  border-radius: 50%;
+  box-shadow: 0 0 4px #00ff66;
+  animation: pulse 2s infinite;
+}
+
+/* Profile readouts */
+.profile-reads {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.profile-read-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #09090b;
+  border: 1px solid #1a1a1c;
+  border-radius: 4px;
+  padding: 0.3rem 0.5rem;
+  font-size: 0.55rem;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+.profile-read-row .lbl { color: #555; font-weight: 700; }
+.profile-read-row .val { color: #ccc; font-weight: 700; }
+.profile-read-row .val.online {
+  color: #00ff66;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.online-dot {
+  width: 4px;
+  height: 4px;
+  background: #00ff66;
+  border-radius: 50%;
+  box-shadow: 0 0 3px #00ff66;
+  animation: pulse 2s infinite;
+}
+
+/* ============================================================
+   MODULE 02 — ENGINEERING MANIFESTO
+   ============================================================ */
+.manifesto-module {
+  flex: 1;
+  min-width: 0;
+}
+.manifesto-oled {
+  background: #030305;
+  border: 1px solid rgba(0, 229, 255, 0.08);
+  border-radius: 0.6rem;
+  padding: 1.25rem 1.5rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.95), 0 0 12px rgba(0, 229, 255, 0.02);
+}
+.manifesto-title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1.25;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.75rem;
+  text-shadow: 0 0 20px rgba(0, 229, 255, 0.08);
+}
+@media (min-width: 768px) {
+  .manifesto-title { font-size: 1.6rem; }
+}
+.manifesto-roles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+.manifesto-role-tag {
+  font-size: 0.6rem;
+  font-weight: 700;
+  color: #00e5ff;
+  background: rgba(0, 229, 255, 0.06);
+  border: 1px solid rgba(0, 229, 255, 0.15);
+  padding: 0.2rem 0.55rem;
+  border-radius: 4px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.manifesto-body {
+  font-size: 0.7rem;
+  color: rgba(200, 240, 255, 0.7);
+  line-height: 1.6;
+  font-weight: 500;
+  max-width: 38rem;
+}
+
+/* ============================================================
+   MODULE 03 — MISSION OBJECTIVE
+   ============================================================ */
+.mission-module {
+  flex: 1.15;
+  min-width: 0;
+}
+.mission-terminal {
+  background: #050507;
+  border: 1px solid #1a1a1c;
+  border-radius: 0.6rem;
+  padding: 1rem 1.25rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.9);
+}
+.mission-directive {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+.mission-line {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: rgba(200, 240, 255, 0.85);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.mission-line .prefix {
+  color: #00e5ff;
+  font-size: 0.6rem;
+  text-shadow: 0 0 4px rgba(0, 229, 255, 0.4);
+  flex-shrink: 0;
+}
+
+/* ============================================================
+   MODULE 04 — CURRENT STATUS
+   ============================================================ */
+.status-module {
+  flex: 0.85;
+  min-width: 0;
+}
+.status-display {
+  background: #09090b;
+  border: 1px solid #1a1a1c;
+  border-radius: 0.6rem;
+  padding: 1rem 1.25rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.85);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 7rem;
+}
+.status-title {
+  font-size: 0.5rem;
+  color: #555;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+.status-value-area {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+.status-text {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #ff9f0a;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  text-shadow: 0 0 6px rgba(255, 159, 10, 0.3);
+}
+.terminal-cursor {
+  display: inline-block;
+  width: 0.55em;
+  height: 1.1em;
+  background: #ff9f0a;
+  margin-left: 3px;
+  vertical-align: text-bottom;
+  animation: blink-cursor 1s step-end infinite;
+}
+@keyframes blink-cursor {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+.status-footer {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.5rem;
+  color: #555;
+  margin-top: 0.5rem;
+}
+.status-activity-led {
+  width: 5px;
+  height: 5px;
+  background: #ff9f0a;
+  border-radius: 50%;
+  box-shadow: 0 0 3px #ff9f0a;
+  animation: pulse 2s infinite;
+}
+
+/* ============================================================
+   MODULE 05 — SYSTEM STATUS STRIP
+   ============================================================ */
+.system-strip {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 2px;
+  background: #0a0a0c;
+  border: 1px solid #1a1a1c;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  position: relative;
+  z-index: 2;
+}
+.strip-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.6rem;
+  background: #0d0d0f;
+  font-size: 0.5rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+.strip-led {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.strip-led.green {
+  background: #00ff66;
+  box-shadow: 0 0 3px #00ff66;
+}
+.strip-led.cyan {
+  background: #00e5ff;
+  box-shadow: 0 0 3px #00e5ff;
+}
+.strip-led.amber {
+  background: #ff9f0a;
+  box-shadow: 0 0 3px #ff9f0a;
+}
+.strip-label {
+  color: #444;
+  white-space: nowrap;
+}
+.strip-dots {
+  flex: 1;
+  border-bottom: 1px dotted #222;
+  min-width: 8px;
+}
+.strip-value {
+  color: #ccc;
+  white-space: nowrap;
+}
+.strip-value.green { color: #00ff66; }
+
+/* ============================================================
+   FOOTER STRIP
+   ============================================================ */
+.hero-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.5rem;
+  color: #444;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding-top: 0.4rem;
+  border-top: 1px solid rgba(26, 26, 28, 0.6);
+  position: relative;
+  z-index: 2;
+}
+.hero-footer .health {
+  color: #00ff66;
+}
+
+/* ============================================================
+   CORNER SCREWS
+   ============================================================ */
+.corner { position: absolute; z-index: 5; }
+.corner.top-left { top: 0.75rem; left: 0.75rem; }
+.corner.top-right { top: 0.75rem; right: 0.75rem; }
+.corner.bottom-left { bottom: 0.75rem; left: 0.75rem; }
+.corner.bottom-right { bottom: 0.75rem; right: 0.75rem; }
+
+/* ============================================================
+   LAYOUT ROWS
+   ============================================================ */
+.hero-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  position: relative;
+  z-index: 2;
+}
+@media (min-width: 768px) {
+  .hero-row { flex-direction: row; }
+}
+
+/* ============================================================
+   ANIMATIONS
+   ============================================================ */
+@keyframes pulse {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+
+/* ============================================================
+   RESPONSIVE — Mobile stacking for strip
+   ============================================================ */
+@media (max-width: 767px) {
+  .system-strip {
+    grid-template-columns: 1fr 1fr;
+  }
+  .strip-cell:last-child {
+    grid-column: span 2;
+  }
+  .profile-core {
+    flex: none;
+    width: 100%;
+  }
+  .manifesto-title {
+    font-size: 1.15rem;
+  }
+}
