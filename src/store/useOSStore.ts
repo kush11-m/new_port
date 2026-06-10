@@ -31,7 +31,7 @@ interface OSState {
 }
 
 const initialWindows: Record<AppID, OSWindow> = {
-  'control-center': { id: 'control-center', title: 'CONTROL CENTER', isOpen: false, isMinimized: false, zIndex: 0, width: 1475, height: 785, x: 80, y: 40 },
+  'control-center': { id: 'control-center', title: 'CONTROL CENTER', isOpen: false, isMinimized: false, zIndex: 0, width: 1334, height: 800, x: 80, y: 40 },
   'projects-lab': { id: 'projects-lab', title: 'PROJECTS LAB', isOpen: false, isMinimized: false, zIndex: 0, width: 900, height: 700, x: 150, y: 100 },
   'terminal': { id: 'terminal', title: 'TERMINAL', isOpen: false, isMinimized: false, zIndex: 0, width: 600, height: 400, x: 200, y: 150 },
   'archive': { id: 'archive', title: 'ARCHIVE', isOpen: false, isMinimized: false, zIndex: 0, width: 700, height: 500, x: 250, y: 200 },

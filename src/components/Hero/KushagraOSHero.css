@@ -567,6 +567,14 @@
 /* ============================================================
    RESPONSIVE — Mobile stacking for strip
    ============================================================ */
+@media (max-width: 1024px) {
+  .kushagra-hero {
+    overflow-y: visible;
+    flex: none;
+    height: auto;
+  }
+}
+
 @media (max-width: 767px) {
   .system-strip {
     grid-template-columns: 1fr 1fr;
@@ -580,5 +588,18 @@
   }
   .manifesto-title {
     font-size: 1.15rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .system-strip {
+    grid-template-columns: 1fr;
+  }
+  .strip-cell:last-child {
+    grid-column: span 1;
+  }
+  .portrait-mount {
+    width: 9.5rem;
+    height: 9.5rem;
   }
 }

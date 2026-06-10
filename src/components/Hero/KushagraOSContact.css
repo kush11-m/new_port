@@ -150,6 +150,14 @@
 .kushagra-contact .corner.bottom-right { bottom: 0.75rem; right: 0.75rem; }
 
 /* ---- Responsive adjustments ---- */
+@media (max-width: 1024px) {
+  .kushagra-contact {
+    overflow-y: visible;
+    flex: none;
+    height: auto;
+  }
+}
+
 @media (max-width: 480px) {
   .ports-grid {
     grid-template-columns: 1fr;

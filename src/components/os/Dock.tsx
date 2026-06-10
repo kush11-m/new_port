@@ -130,6 +130,7 @@ export const Dock = () => {
                 title={label}
                 variant={isActive ? "blue" : "dark"}
                 active={isActive}
+                size={isSmallScreen ? "sm" : "md"}
                 className="group animate-none cursor-pointer"
               >
                 <Icon 
@@ -142,7 +143,8 @@ export const Dock = () => {
               {isOpen && (
                 <div 
                   className={clsx(
-                    "absolute -bottom-3 left-1/2 -translate-x-1/2 w-1.5 h-1.5 rounded-full",
+                    "absolute left-1/2 -translate-x-1/2 w-1.5 h-1.5 rounded-full",
+                    isSmallScreen ? "-bottom-2.5" : "-bottom-3",
                     isActive ? "bg-[#00e5ff] shadow-[0_0_5px_#00e5ff]" : "bg-gray-500"
                   )}
                 />

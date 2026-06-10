@@ -126,9 +126,9 @@ export const Window: React.FC<WindowProps> = ({ id, children }) => {
       <div className="handle flex justify-between items-center h-12 px-4 bg-[#1c1c1e] border-b border-[#2c2c2e] cursor-grab active:cursor-grabbing shadow-[var(--shadow-inner-bevel)] select-none">
         
         {/* Left Side: Screw + Title */}
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-3 min-w-0">
           <div className="w-1.5 h-1.5 rounded-full bg-[#444] shadow-[inset_0_1px_1px_rgba(0,0,0,0.8)] shrink-0" />
-          <span className="text-[10px] uppercase tracking-widest text-white font-mono font-bold leading-none">
+          <span className="text-[10px] uppercase tracking-widest text-white font-mono font-bold leading-none truncate max-w-[150px] sm:max-w-none">
             {id === 'terminal' ? 'KUSHAGRA.OS TERMINAL' : windowState.title}
           </span>
         </div>

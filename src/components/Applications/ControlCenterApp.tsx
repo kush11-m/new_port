@@ -78,7 +78,7 @@ const ControlCenterApp = () => {
     <div className="h-full w-full p-2 sm:p-4 flex flex-col lg:flex-row gap-4 text-gray-300 bg-[#0d0d0f] overflow-y-auto lg:overflow-hidden select-none font-mono">
       
       {/* Sidebar Navigation - Reduced roundness (rounded-xl lg:rounded-2xl) */}
-      <div className="w-full lg:w-[88px] h-auto lg:h-auto lg:self-stretch bg-gradient-to-b from-[#161619] to-[#0e0e10] border border-[#2c2c2e] rounded-xl lg:rounded-2xl shadow-[var(--shadow-panel)] flex flex-row lg:flex-col items-center justify-between p-3 lg:py-6 lg:px-0 shrink-0 relative overflow-hidden">
+      <div className="w-full lg:w-[88px] h-auto lg:h-auto lg:self-stretch bg-gradient-to-b from-[#161619] to-[#0e0e10] border border-[#2c2c2e] rounded-xl lg:rounded-2xl shadow-[var(--shadow-panel)] flex flex-row lg:flex-col items-center justify-between p-3 lg:py-6 lg:px-0 shrink-0 relative overflow-hidden sticky top-0 lg:relative lg:top-auto z-40">
         {/* Subtle brushed highlight on top */}
         <div className="absolute top-0 left-0 w-full h-[2px] bg-gradient-to-r from-transparent via-[#444] to-transparent opacity-35" />
         
