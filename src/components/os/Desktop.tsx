@@ -5,6 +5,7 @@ import { useOSStore, AppID } from "@/store/useOSStore";
 import { Window } from "./Window";
 import { Dock } from "./Dock";
 import { AsciiWallpaper } from "./AsciiWallpaper";
+import { CustomCursor } from "./CustomCursor";
 import { LoadingScreen } from "../ui/LoadingScreen";
 
 import ControlCenterApp from "../Applications/ControlCenterApp";
@@ -214,6 +215,9 @@ export const Desktop = () => {
 
       {/* Dock */}
       <Dock />
+
+      {/* Custom HUD Cursor */}
+      <CustomCursor />
     </div>
   );
 };

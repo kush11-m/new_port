@@ -25,6 +25,13 @@ const directories = [
     name: "CERTIFICATIONS",
     files: [
       { 
+        id: "f7", 
+        name: "Hubspot Digital Marketing.png", 
+        path: "/documents/Hubspot Digital Marketing.png", 
+        size: "127.0 KB", 
+        date: "2026-07-02" 
+      },
+      { 
         id: "f4", 
         name: "Foundations of Prompt Engineering - AWS.pdf", 
         path: "/documents/Foundations of Prompt Engineering - AWS.pdf", 

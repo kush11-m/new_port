@@ -44,3 +44,61 @@
 .no-scrollbar::-webkit-scrollbar {
   display: none; /* Chrome, Safari and Opera */
 }
+
+/* Custom 8-bit Mac OS Cursors */
+@media (min-width: 1025px) and (pointer: fine) {
+  /* Base Normal Pointer */
+  *, html, body {
+    cursor: url('/cursor/extracted/Normal_Select_32x32_hotspot_0_2.png') 0 2, default !important;
+  }
+
+  /* Clickable elements / Links */
+  a, 
+  button, 
+  [role="button"], 
+  .cursor-pointer, 
+  .keycap,
+  input[type="submit"],
+  input[type="button"],
+  button *,
+  a * {
+    cursor: url('/cursor/extracted/Link_Select_Black_32x32_hotspot_15_9.png') 15 9, pointer !important;
+  }
+
+  /* Text Inputs */
+  input[type="text"],
+  input[type="search"],
+  input[type="email"],
+  input[type="password"],
+  input[type="number"],
+  textarea,
+  .cursor-text {
+    cursor: url('/cursor/extracted/Text_Select_32x32_hotspot_19_16.png') 19 16, text !important;
+  }
+
+  /* Grab window handles */
+  .cursor-grab, 
+  .handle,
+  .handle * {
+    cursor: url('/cursor/extracted/Location_Select_Black_32x32_hotspot_6_4.png') 6 4, grab !important;
+  }
+
+  /* Active dragging state */
+  .cursor-grabbing,
+  .cursor-grabbing * {
+    cursor: url('/cursor/extracted/Move_32x32_hotspot_19_14.png') 19 14, grabbing !important;
+  }
+
+  /* Help state */
+  .cursor-help {
+    cursor: url('/cursor/extracted/Help_Select_32x32_hotspot_0_1.png') 0 1, help !important;
+  }
+
+  /* Unavailable/Forbidden */
+  .cursor-not-allowed,
+  [disabled],
+  [disabled] * {
+    cursor: url('/cursor/extracted/Unavailable_32x32_hotspot_18_15.png') 18 15, not-allowed !important;
+  }
+}
+
